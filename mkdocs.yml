@@ -1,0 +1,13 @@
+site_name: My Docs
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - search.highlight
+    - content.code.copy
+nav:
+  - Accueil: index.md
+  - Analyse immeuble: immeuble.md
+  - Analyse du code: code.md
+  
+
